@@ -1,1 +1,1 @@
-**&copy; 2016 The Numix Project**
+<p align="center"><strong>&copy; 2016 The Numix Project</strong></p>
